@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-VALD870424HCSZPV06
+VALD870424HCSZPV06
